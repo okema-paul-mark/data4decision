@@ -1,0 +1,59 @@
+
+!.vscode/extensions.json
+# Editor directories and files
+# Environment variables (contains the Web3Forms access key)
+# Flutter / Dart
+# General
+# Java / Gradle / Maven
+# Logs
+# Node
+# Python
+*.cache.dill.track.dill
+*.class
+*.db
+*.dill
+*.egg-info/
+*.jar
+*.local
+*.log
+*.njsproj
+*.ntvs*
+*.pyc
+*.pyo
+*.sln
+*.sqlite3
+*.suo
+*.sw?
+.DS_Store
+.cache/
+.dart_tool/
+.env
+.env.*
+.env.local
+.gradle/
+.idea
+.mypy_cache/
+.next/
+.nuxt/
+.packages
+.pytest_cache/
+.ruff_cache/
+.venv/
+.vscode/*
+__pycache__/
+build/
+coverage/
+dist
+dist-ssr
+dist/
+env/
+lerna-debug.log*
+logs
+node_modules
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+target/
+venv/
+yarn-debug.log*
+yarn-error.log*
